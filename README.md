@@ -298,3 +298,9 @@ restaurant-automation/
     smoke_test.py        End to end API smoke test
   README.md
 ```
+
+---
+
+## Built by Zavrixa
+
+Built by [Zavrixa](https://zavrixa.online), a web agency in Chattogram, Bangladesh. We build websites, Django applications, and automation for dental, HVAC, med spa, and roofing businesses in the USA, Canada, Australia, and Europe. Website audit from $50: https://zavrixa.online/audit/
